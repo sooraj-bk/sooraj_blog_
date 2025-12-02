@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Mini Blog</h1>
+    </header>
+
+    <!-- Add/Edit Post Form -->
+    <section class="form-section">
+      <form id="postForm">
+        <div class="form-group">
+          <input 
+            type="text" 
+            id="title" 
+            placeholder="Enter post title..." 
+            maxlength="200"
+            required
+          >
+        </div>
+        <div class="form-group">
+          <textarea 
+            id="content" 
+            placeholder="Write your post content..." 
+            rows="5"
+            required
+          ></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" id="submitBtn">➕ Add Post</button>
+          <button type="button" id="cancelBtn" style="display: none;">❌ Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Posts List -->
+    <section class="posts-section">
+      <h2>All Posts</h2>
+      <div id="postsList" class="posts-list">
+        <div class="loading">Loading posts...</div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
